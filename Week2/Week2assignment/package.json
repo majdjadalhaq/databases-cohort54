@@ -1,0 +1,13 @@
+{
+    "name": "week2-assignment",
+    "version": "1.0.0",
+    "description": "Week 2 SQL Assignment",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+        "pg": "^8.11.3"
+    }
+}
