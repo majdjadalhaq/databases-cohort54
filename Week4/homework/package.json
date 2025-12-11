@@ -1,0 +1,15 @@
+{
+    "name": "homework-week4",
+    "version": "1.0.0",
+    "description": "MongoDB Aggregation and Transactions Exercises",
+    "main": "index.js",
+    "scripts": {
+        "ex1:import": "node ex1-aggregation/import_data.js",
+        "ex1:aggregate": "node ex1-aggregation/aggregations.js",
+        "ex2": "node ex2-transactions/index.js"
+    },
+    "dependencies": {
+        "mongodb": "^6.0.0"
+    },
+    "author": ""
+}
